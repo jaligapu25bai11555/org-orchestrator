@@ -1,0 +1,111 @@
+{
+  "departments": [
+    {
+      "name": "IT Security",
+      "code": "IT_SEC",
+      "description": "Handles cybersecurity, MFA, data protection, encryption, and system security controls",
+      "categories": ["cybersecurity", "data_privacy"],
+      "managers": [
+        {
+          "name": "Arjun Mehta",
+          "email": "arjun.mehta@bank.ai",
+          "designation": "Chief Information Security Officer",
+          "seniority_level": 4
+        },
+        {
+          "name": "Priya Sharma",
+          "email": "priya.sharma@bank.ai",
+          "designation": "Security Operations Manager",
+          "seniority_level": 3
+        }
+      ]
+    },
+    {
+      "name": "Compliance Team",
+      "code": "COMPLIANCE",
+      "description": "Manages KYC, AML, regulatory filings, RBI circulars, and compliance reporting obligations",
+      "categories": ["kyc", "aml", "reporting", "general"],
+      "managers": [
+        {
+          "name": "Rajan Verma",
+          "email": "rajan.verma@bank.ai",
+          "designation": "Chief Compliance Officer",
+          "seniority_level": 4
+        },
+        {
+          "name": "Anita Nair",
+          "email": "anita.nair@bank.ai",
+          "designation": "Compliance Manager",
+          "seniority_level": 3
+        }
+      ]
+    },
+    {
+      "name": "Human Resources",
+      "code": "HR",
+      "description": "Manages HR policies, mandatory employee training, and workforce compliance programs",
+      "categories": ["hr_policy"],
+      "managers": [
+        {
+          "name": "Sunita Reddy",
+          "email": "sunita.reddy@bank.ai",
+          "designation": "Chief People Officer",
+          "seniority_level": 4
+        },
+        {
+          "name": "Deepak Kapoor",
+          "email": "deepak.kapoor@bank.ai",
+          "designation": "HR Compliance Manager",
+          "seniority_level": 3
+        }
+      ]
+    },
+    {
+      "name": "Risk Operations",
+      "code": "RISK_OPS",
+      "description": "Handles fraud monitoring, operational risk assessment, risk mitigation strategies",
+      "categories": ["fraud_monitoring", "risk_management"],
+      "managers": [
+        {
+          "name": "Vikram Singh",
+          "email": "vikram.singh@bank.ai",
+          "designation": "Chief Risk Officer",
+          "seniority_level": 4
+        },
+        {
+          "name": "Meera Pillai",
+          "email": "meera.pillai@bank.ai",
+          "designation": "Risk Operations Manager",
+          "seniority_level": 3
+        }
+      ]
+    },
+    {
+      "name": "Treasury & Finance",
+      "code": "TREASURY",
+      "description": "Manages liquidity ratios, capital adequacy norms (BASEL III), and financial regulatory compliance",
+      "categories": ["liquidity", "capital_adequacy"],
+      "managers": [
+        {
+          "name": "Rahul Bose",
+          "email": "rahul.bose@bank.ai",
+          "designation": "Chief Financial Officer",
+          "seniority_level": 4
+        },
+        {
+          "name": "Kavitha Menon",
+          "email": "kavitha.menon@bank.ai",
+          "designation": "Treasury Compliance Manager",
+          "seniority_level": 3
+        }
+      ]
+    }
+  ],
+  "escalation_chain": {
+    "IT_SEC":    ["priya.sharma@bank.ai", "arjun.mehta@bank.ai", "ceo@bank.ai"],
+    "COMPLIANCE": ["anita.nair@bank.ai",  "rajan.verma@bank.ai",  "ceo@bank.ai"],
+    "HR":         ["deepak.kapoor@bank.ai","sunita.reddy@bank.ai", "ceo@bank.ai"],
+    "RISK_OPS":   ["meera.pillai@bank.ai", "vikram.singh@bank.ai", "ceo@bank.ai"],
+    "TREASURY":   ["kavitha.menon@bank.ai","rahul.bose@bank.ai",   "ceo@bank.ai"]
+  }
+}
